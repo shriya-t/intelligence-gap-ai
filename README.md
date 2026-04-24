@@ -133,4 +133,4 @@ The seven intelligence quotients offer a more complete, more honest, and more et
 
 ---
 
-*This paper is an independent preprint uploaded to GitHub on April 2026 for timestamp and priority purposes. The author's original idea — applying the seven human intelligence quotients as a direct evaluative lens for AI — predates any subsequent formal publication.*
+"I'm sharing this paper here in April 2026 to establish a clear record of when this idea was first put forward. The core argument — that AI should be evaluated across all seven human intelligence quotients — is my original work, and this upload predates any future formal publication."
